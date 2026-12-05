@@ -1,4 +1,6 @@
 // Bitcoin Prediction Price Tomorrow — make.fun program/v1 entry.
+// Competition: u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe — entries close 2026-12-05 22:20 Taipei.
+// Entry: a single line of 98 characters, inside the 1–280 gate.
 //
 // Writes the answer text to $MAKEFUN_OUTPUT_DIR/entry.txt (the grader
 // mounts that as /output; locally run MAKEFUN_OUTPUT_DIR=out node main.ts).
